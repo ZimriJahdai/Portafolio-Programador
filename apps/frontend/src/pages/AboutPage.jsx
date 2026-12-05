@@ -1,6 +1,5 @@
 import desarrollandoImage from '../assets/Desarrollando.png';
-import { FaCode, FaLaptopCode, FaMobileAlt, FaServer } from 'react-icons/fa';
-import { MdContactMail, MdSchool, MdWork } from 'react-icons/md';
+import { FaCode, FaMobileAlt, FaServer } from 'react-icons/fa';
 
 const skills = [
   { label: 'React', percent: '85%' },
@@ -13,6 +12,11 @@ const skills = [
   { label: 'MongoDB / PostgreSQL', percent: '85%' },
   { label: 'HTML & CSS', percent: '90%' },
   { label: 'Docker', percent: '85%' },
+  { label: 'Ionic', percent: '85%' },
+  { label: 'Angular', percent: '85%' },
+  { label: 'Flutter', percent: '85%' },
+  { label: 'TypeScript', percent: '85%' },
+  { label: 'Python', percent: '85%' },
 ];
 
 export default function AboutPage() {
@@ -22,30 +26,20 @@ export default function AboutPage() {
         <div className="about-hero-content">
           <p className="eyebrow">Acerca de mí</p>
           <h2>Construyo aplicaciones que resuelven problemas reales.</h2>
-          <p>Soy desarrollador full-stack con experiencia práctica en React, Node.js, Java Spring Boot y .NET. Mi trabajo se centra en entregar proyectos usables, confiables y fáciles de escalar, con código limpio y resultados medibles para el usuario y el negocio.</p>
+          <p>Soy desarrollador full-stack y creo aplicaciones web y móviles que simplifican tareas y apoyan los procesos de negocio. Trabajo desde la definición de requisitos hasta la implementación, combinando interfaces fáciles de usar, servicios que conectan sistemas y una estructura de código que facilita el mantenimiento. Más abajo, en <a href="#habilidades">Habilidades</a>, puedes consultar las tecnologías y herramientas que utilizo.</p>
         </div>
         <div className="about-hero-image">
           <img src={desarrollandoImage} alt="Desarrollando" />
         </div>
       </section>
 
-      <section className="grid-2">
-        <article className="card info-grid">
-          <div className="info-pill"><MdContactMail /> <strong>Teléfono:</strong> 3697-1792</div>
-          <div className="info-pill"><MdContactMail /> <strong>Correo:</strong> <a href="mailto:zimrilopez2006@gmail.com">zimrilopez2006@gmail.com</a></div>
-          <div className="info-pill"><MdSchool /> <strong>Educación:</strong> 6to Perito en Informática</div>
-          <div className="info-pill"><FaLaptopCode /> <strong>Experiencia:</strong> 3 años entregando soluciones web y móviles.</div>
-          <div className="info-pill"><MdWork /> <strong>Enfoque:</strong> entregar productos funcionales, fáciles de mantener y listos para crecer.</div>
-        </article>
-
-        <article className="card">
-          <p className="eyebrow">Perfil</p>
-          <h3>Lo que ofrezco</h3>
-          <p>Aplico metodologías prácticas para convertir requerimientos en aplicaciones concretas: interfaces claras, APIs estables y despliegues operativos. Priorizar la usabilidad y el mantenimiento es mi forma de asegurar que cada proyecto genere valor real.</p>
-        </article>
+      <section className="card">
+        <p className="eyebrow">Perfil</p>
+        <h3>Lo que ofrezco</h3>
+        <p>Desarrollo aplicaciones web y móviles alineadas con los procesos de cada empresa. Convierto requisitos de negocio en interfaces claras, APIs e integraciones de datos, con una estructura de código que facilita el mantenimiento y la incorporación de nuevas funcionalidades.</p>
       </section>
 
-      <section className="card">
+      <section id="habilidades" className="card">
         <p className="eyebrow">Habilidades</p>
         <h2>Tecnologías y herramientas que manejo</h2>
         <div className="skills-grid">
@@ -67,9 +61,9 @@ export default function AboutPage() {
       </section>
 
       <section className="grid-3">
-        <article className="card mini-card"><FaCode className="icon" /><h3>Frontend</h3><p>React, HTML, CSS y Tailwind para experiencias atractivas y con diseño responsivo.</p></article>
-        <article className="card mini-card"><FaServer className="icon" /><h3>Backend</h3><p>Node.js, .NET y Java Spring Boot para construir APIs y lógica de negocio sólida.</p></article>
-        <article className="card mini-card"><FaMobileAlt className="icon" /><h3>Mobile</h3><p>React Native para soluciones móviles rápidas, funcionales y enfocadas en el usuario.</p></article>
+        <article className="card mini-card"><FaCode className="icon" /><h3>Frontend</h3><p>Diseño y desarrollo interfaces claras que se adaptan a distintos dispositivos y facilitan la navegación.</p></article>
+        <article className="card mini-card"><FaServer className="icon" /><h3>Backend</h3><p>Desarrollo servicios que aplican reglas de negocio, validan datos e integran aplicaciones con otros sistemas.</p></article>
+        <article className="card mini-card"><FaMobileAlt className="icon" /><h3>Mobile</h3><p>Desarrollo aplicaciones móviles con flujos sencillos, tiempos de respuesta ágiles e interfaces adaptadas al uso táctil.</p></article>
       </section>
 
       <section className="card">
@@ -85,7 +79,7 @@ export default function AboutPage() {
           <div>
             <h3>Educación</h3>
             <ul>
-              <li>6to Perito en Informática, con formación enfocada en programación, lógica computacional y desarrollo de software.</li>
+              <li>Técnico en Informática, Fundación Kinal, con formación enfocada en programación, lógica computacional y desarrollo de software.</li>
               <li>Base sólida en desarrollo web, aplicaciones móviles y manejo de datos para crear soluciones útiles.</li>
               <li>Enfoque continuo en aprender tecnologías modernas y aplicarlas de forma práctica en proyectos concretos.</li>
             </ul>
@@ -93,6 +87,7 @@ export default function AboutPage() {
           <div>
             <h3>Experiencia</h3>
             <ul>
+              <li>Prácticas profesionales de tres meses en Fundación Génesis Empresarial como auxiliar de bases de datos. Realicé tareas de normalización de tablas y trabajé con índices, disparadores (triggers) y procedimientos almacenados.</li>
               <li>Desarrollo de aplicaciones con React, React Native, Node.js, .NET y Java Spring Boot.</li>
               <li>Participación en proyectos para restaurantes, banca y peluquería, con énfasis en funcionalidad, organización y experiencia de usuario.</li>
               <li>Práctica en integración de bases de datos, consumo de APIs, control de versiones con Git y uso de herramientas como Docker.</li>
